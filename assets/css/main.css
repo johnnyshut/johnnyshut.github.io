@@ -1254,6 +1254,11 @@ body {
     margin-bottom: 0;
 }
 
+.talk-body p.talk-result {
+    color: var(--color-text);
+    font-weight: 500;
+}
+
 .talk-links .project-link + .project-link {
     margin-left: var(--spacing-4);
 }
